@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ckavqb25bdaul"]
+
+[ext_resource type="PackedScene" uid="uid://ddc8k6gybq8ur" path="res://character_body_3d.tscn" id="1_f3sb7"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_f3sb7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_f3sb7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fj7yv"]
+
+[node name="Node3D" type="Node3D" unique_id=2063859771]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1262900742]
+physics_material_override = SubResource("PhysicsMaterial_f3sb7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1296049546]
+transform = Transform3D(200, 0, 0, 0, 0.5, 0, 0, 0, 200, 0, 0, 0)
+mesh = SubResource("BoxMesh_f3sb7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1744334884]
+transform = Transform3D(200, 0, 0, 0, 0.5, 0, 0, 0, 200, 0, 0, 0)
+shape = SubResource("BoxShape3D_fj7yv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=304733726]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[node name="CharacterBody3D" parent="." unique_id=1527864637 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16464806, 0.24999905, 0.9114406)

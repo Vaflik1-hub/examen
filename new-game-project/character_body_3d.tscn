@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ddc8k6gybq8ur"]
+
+[ext_resource type="Script" uid="uid://cd0ptv3luj67m" path="res://characterBody3d.gd" id="1_fb3t6"]
+[ext_resource type="PackedScene" uid="uid://r67852c6h40g" path="res://KayKit_Adventurers_2.0_FREE/Characters/gltf/Knight.glb" id="1_iwpo4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fb3t6"]
+height = 2.4665527
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1527864637]
+script = ExtResource("1_fb3t6")
+
+[node name="Knight" parent="." unique_id=1160154989 instance=ExtResource("1_iwpo4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06645632, 0, 0.35049152)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2142511313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.039996147, 1.2095013, 0.41329932)
+shape = SubResource("CapsuleShape3D_fb3t6")
+
+[node name="camerapivot" type="Node3D" parent="." unique_id=2018023372]
+
+[node name="Camera3D" type="Camera3D" parent="camerapivot" unique_id=1644477316]
+transform = Transform3D(-1, 1.6976143e-10, -1.5099529e-07, -2.1472616e-08, 0.9896765, 0.14331989, 1.4946079e-07, 0.14331989, -0.9896765, 0, 2.905589, -1.2240136)
+fov = 119.49914

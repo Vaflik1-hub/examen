@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://buk2k4thprsrs"
+path="res://.godot/imported/Fern_1.obj-356b00bb0d80f0c75e2f6d2be6a9257e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Fern_1.obj-356b00bb0d80f0c75e2f6d2be6a9257e.mesh"]
+
+source_file="res://nature/OBJ/Fern_1.obj"
+dest_files=["res://.godot/imported/Fern_1.obj-356b00bb0d80f0c75e2f6d2be6a9257e.mesh", "res://.godot/imported/Fern_1.obj-356b00bb0d80f0c75e2f6d2be6a9257e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
